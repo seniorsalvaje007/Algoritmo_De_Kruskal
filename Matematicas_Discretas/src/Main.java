@@ -27,6 +27,6 @@ public class Main {
         red.agregarRuta("Guayaquil", "Machala", 181.8, 3);
         red.agregarRuta("Cuenca", "Machala", 230.9, 1);
 
-        red.calcularArbolMinimo("Quito");
+        red.calcularKruskal();
     }
 }
